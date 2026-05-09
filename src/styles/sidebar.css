@@ -1,0 +1,89 @@
+/* === Sidebar container === */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 250px;
+  background: #111;
+  color: #fff;
+  padding: 12px;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.3);
+  transition: width 0.3s ease;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.layout.collapsed .sidebar {
+  width: 60px;
+}
+
+/* === Toggle button === */
+.sidebar button {
+  background: none;
+  border: none;
+  color: #8fc908;
+  cursor: pointer;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+.sidebar button:hover {
+  color: #a6e22e;
+}
+
+/* === Menu tree === */
+.menu-tree ul {
+  padding-left: 0;
+  margin: 0;
+}
+
+.menu-tree li {
+  list-style: none;
+  margin-bottom: 6px;
+}
+
+/* Parent node */
+.menu-tree li div {
+  cursor: pointer;
+  font-weight: 600;
+  color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+.menu-tree li div:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* Submenu */
+.menu-tree li ul {
+  padding-left: 18px;
+  margin-top: 4px;
+}
+
+.menu-tree li ul li {
+  margin: 4px 0;
+}
+
+.menu-tree li ul li a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: block;
+  padding: 6px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu-tree li ul li a:hover {
+  background-color: rgba(255,255,255,0.15);
+  color: #00b8e6;
+}
+
+/* Active link */
+.menu-tree li ul li a.active {
+  background-color: #00b8e6;
+  color: #fff;
+  font-weight: 600;
+}
